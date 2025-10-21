@@ -1,0 +1,116 @@
+body {
+  font-family: "Sylfaen", sans-serif;
+  margin: 0;
+  padding: 0;
+  transition: background 0.4s, color 0.4s;
+}
+
+/* ღია და მუქი რეჟიმები */
+.light-mode {
+  background: #d1dde9;
+  color: #040430;
+}
+.dark-mode {
+  background: #010430;
+  color: #f1f1f1;
+}
+
+/* Header */
+header {
+  background: #121e2f;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+}
+header h1 {
+  margin: 5px 0;
+  font-size: 2em;
+}
+header h3 {
+  margin: 0 0 10px;
+  font-weight: normal;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* რეჟიმის ღილაკი */
+#modeToggle {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.4em;
+  cursor: pointer;
+}
+
+/* Section */
+main {
+  padding: 30px;
+  max-width: 800px;
+  margin: auto;
+}
+section {
+  margin-bottom: 40px;
+}
+aside {
+  background: rgba(244, 245, 247, 0.6);
+  border-left: 4px solid hsl(210, 50%, 58%);
+  padding: 15px;
+  margin: 20px auto;
+  font-style: italic;
+  max-width: 700px;
+}
+
+/* Footer */
+footer {
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+footer ul li {
+  margin: 5px 0;
+}
+
+/* ====== გალერეა ====== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;        /* ყველა სურათი ერთნაირ სიმაღლეზეა */
+  object-fit: cover;    /* სურათი გატენავს ყუთს, პროპორციები შენარჩუნებულია */
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.4);
+}
